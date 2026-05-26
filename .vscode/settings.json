@@ -1,0 +1,6 @@
+{
+    "files.exclude": {
+        "dota_addon/game/tools_asset_info.bin": true,
+        "dota_addon/game/tools_thumbnail_cache*": true,
+    }
+}
